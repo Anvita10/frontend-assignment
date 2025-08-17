@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",            // ✅ for React 17+
+    "esModuleInterop": true,       // ✅ fixes import issues
+    "allowSyntheticDefaultImports": true,
+    "types": ["jest", "node"],     // ✅ so Jest globals (describe, it, etc.) work
+    "moduleResolution": "node",    
+    "module": "commonjs"           // ✅ Jest prefers CJS over ESM
+  },
+  "include": [
+    "src",
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.test.ts",
+    "**/*.test.tsx"
+  ]
+}
